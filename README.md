@@ -1,12 +1,12 @@
 # Desearch for Dart
 
-A thin HTTP SDK for the [Desearch API](https://api.desearch.ai/docs). It preserves API field names and JSON response shapes and provides generated methods over one reusable HTTP client.
+A thin HTTP SDK for the [Desearch API](https://www.desearch.ai/docs/guide/introduction/desearch-ai). It preserves API field names and JSON response shapes and provides generated methods over one reusable HTTP client.
 
-Version 0.1.0 requires **Dart 3.14.1**, pinned exactly for reproducible generation and verification. Flutter and browser runtimes have not been verified.
+This SDK requires **Dart 3.14.1**, pinned exactly for reproducible generation and verification. Flutter and browser runtimes have not been verified.
 
 ## Installation
 
-When version 0.1.0 is available on [pub.dev](https://pub.dev/packages/desearch), add it to your Dart application:
+Add the package from [pub.dev](https://pub.dev/packages/desearch) to your Dart application:
 
 ```sh
 dart pub add desearch:^0.1.0

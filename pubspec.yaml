@@ -1,6 +1,6 @@
 name: desearch
 description: A thin Dart client for the Desearch API, with generated endpoint methods and explicit HTTP error handling.
-version: 0.1.0
+version: 0.1.1
 homepage: https://desearch.ai
 repository: https://github.com/Desearch-ai/desearch-dart
 environment:

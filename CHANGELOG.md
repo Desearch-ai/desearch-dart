@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Fix the Desearch API documentation link in the README.
+
 ## 0.1.0
 
 - Initial Dart SDK with generated HTTP endpoint methods.
